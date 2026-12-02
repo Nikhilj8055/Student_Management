@@ -1,7 +1,13 @@
 #include <stdio.h>
 
+void addStudent()
+{
+    printf("Student added successfully\n");
+}
+
 int main()
 {
-    printf("Student Management System\n");
+    addStudent();
+
     return 0;
 }
